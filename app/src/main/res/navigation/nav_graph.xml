@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/headlinesFragment">
+
+    <fragment
+        android:id="@+id/headlinesFragment"
+        android:name="com.example.newsapp.ui.headlines.HeadlinesFragment"
+        android:label="Top Headlines">
+
+        <action
+            android:id="@+id/action_headlines_to_search"
+            app:destination="@id/searchFragment" />
+
+        <action
+            android:id="@+id/action_headlines_to_details"
+            app:destination="@id/detailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.newsapp.ui.search.SearchFragment"
+        android:label="Search">
+
+        <action
+            android:id="@+id/action_search_to_details"
+            app:destination="@id/detailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.example.newsapp.ui.details.DetailsFragment"
+        android:label="Details" />
+</navigation>
